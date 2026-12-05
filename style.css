@@ -1,0 +1,100 @@
+@font-face{font-family:"Bricolage Grotesque";src:url("fonts/bricolage.woff2") format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Inter";src:url("fonts/inter-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter";src:url("fonts/inter-600.woff2") format("woff2");font-weight:600;font-display:swap}
+
+:root{
+  --waldgruen:#1E3A2B;--wiese:#65A30D;--wiese-hell:#A3E635;--akzent:#3F6212;
+  --grund:#FBFAF6;--flaeche:#EFF2E8;--text:#1B2B22;--text-gedaempft:#4B5A50;--linie:#DDE3D3;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --sans:"Inter","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--grund);color:var(--text);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--akzent);text-underline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--display);color:var(--waldgruen);margin:0;letter-spacing:-.01em}
+
+header{padding:28px 0}
+.marke{font-family:var(--display);font-weight:650;font-size:24px;color:var(--waldgruen);text-decoration:none;letter-spacing:-.01em}
+.marke span{font-weight:300;color:var(--text-gedaempft)}
+
+.hero{padding:40px 0 0}
+.hero .slo{font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--akzent);margin:0 0 18px}
+.hero h1{font-weight:650;font-size:clamp(52px,9vw,120px);line-height:.95}
+.hero h1 span{display:block;font-weight:300;color:var(--text-gedaempft);font-size:.42em;line-height:1.2;margin-top:12px}
+.hero p{font-size:clamp(18px,2vw,21px);color:var(--text-gedaempft);max-width:40ch;margin:28px 0 0}
+.landschaft{display:block;width:100%;height:auto;margin-top:56px}
+.l-berg{fill:var(--waldgruen)}
+.l-huegel{fill:var(--wiese)}
+.l-wiese{fill:var(--wiese-hell)}
+.l-burg{fill:var(--grund)}
+
+section{padding:88px 0;border-top:1px solid var(--linie)}
+section.flaeche{background:var(--flaeche);border-top:0}
+h2{font-weight:650;font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin-bottom:24px}
+.zwei{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start}
+.zwei p{margin:0 0 16px}
+
+.name{display:flex;flex-wrap:wrap;gap:16px;margin-top:8px}
+.wort{background:var(--grund);border:1px solid var(--linie);border-radius:12px;padding:18px 22px;min-width:150px}
+.wort b{display:block;font-family:var(--display);font-weight:650;font-size:26px;color:var(--waldgruen);line-height:1.1}
+.wort small{font-size:14px;color:var(--text-gedaempft)}
+
+.fakten{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin:8px 0 0;padding:0;list-style:none}
+.fakten li{border-top:2px solid var(--wiese);padding-top:16px}
+.fakten b{display:block;font-family:var(--display);font-weight:650;font-size:30px;color:var(--waldgruen);line-height:1.1}
+.fakten small{font-size:14px;color:var(--text-gedaempft)}
+
+footer{color:var(--text-gedaempft);font-size:14px;padding:28px 0 40px;border-top:1px solid var(--linie)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--text-gedaempft)}
+.text{padding:24px 0 96px;max-width:68ch}
+.text h1{font-size:44px;margin-bottom:32px}
+.text h2{font-size:24px;margin:40px 0 12px}
+
+@media (max-width:820px){
+  .zwei{grid-template-columns:1fr;gap:16px}
+  .fakten{grid-template-columns:1fr 1fr}
+  section{padding:64px 0}
+}
+
+.naehe{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:8px}
+.naehe article{background:var(--grund);border:1px solid var(--linie);border-radius:12px;padding:32px}
+.naehe h3{font-weight:650;font-size:28px;line-height:1.15;margin:0 0 14px}
+.naehe p{margin:0 0 12px;color:var(--text-gedaempft)}
+.naehe p:last-child{margin-bottom:0}
+.label{display:block;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--akzent);margin-bottom:10px}
+@media (max-width:820px){.naehe{grid-template-columns:1fr;gap:20px}.naehe article{padding:24px}}
+.naehe article{overflow:hidden}
+.bild{margin:-32px -32px 24px}
+.bild img{display:block;width:100%;height:240px;object-fit:cover}
+.bild figcaption{font-size:12px;color:var(--text-gedaempft);padding:8px 32px 0}
+.bild figcaption a{color:var(--text-gedaempft)}
+@media (max-width:820px){.bild{margin:-24px -24px 20px}.bild figcaption{padding:8px 24px 0}.bild img{height:200px}}
+section.luft{padding-bottom:56px}
+.luftbild{margin:0}
+.kacheln{display:grid;grid-template-columns:repeat(6,1fr);aspect-ratio:2/1;overflow:hidden;max-height:560px}
+.kacheln img{display:block;width:100%;height:auto;aspect-ratio:1}
+.luftbild figcaption{font-size:12px;color:var(--text-gedaempft);padding-top:10px}
+.luftbild figcaption a{color:var(--text-gedaempft)}
+.luft-img{display:block;width:100%;height:auto;max-height:560px;object-fit:cover}
+.hero .luftbild{margin:48px 0 0}
+.hero .luft-img{border-radius:12px;max-height:none;aspect-ratio:2/1}
+.hero{padding-bottom:72px}
+.luftbild figcaption{padding-top:10px}
+.fakten{grid-template-columns:repeat(3,1fr)}
+.umgebung{margin-bottom:40px}
+@media (max-width:820px){.fakten{grid-template-columns:1fr 1fr}}
+@media (max-width:820px){.fakten{grid-template-columns:repeat(3,1fr);gap:16px}.fakten b{font-size:21px}.fakten small{font-size:12px}}
+.zeitleiste{list-style:none;margin:0;padding:0;border-left:2px solid var(--wiese)}
+.zeitleiste li{position:relative;padding:0 0 28px 28px}
+.zeitleiste li:last-child{padding-bottom:0}
+.zeitleiste li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--grund);border:2px solid var(--wiese)}
+.zeitleiste b{display:block;font-family:var(--display);font-weight:650;font-size:20px;color:var(--waldgruen);margin-bottom:4px}
+.zeitleiste p{margin:0;color:var(--text-gedaempft)}
+.karte{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:2/1;background:var(--flaeche)}
+.karte .luft-img{border-radius:0;width:100%;height:100%;object-fit:cover}
+.karte.aktiv{cursor:grab}
+.erkunden{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);background:var(--grund);color:var(--waldgruen);border:0;border-radius:999px;padding:12px 22px;font:600 15px/1 var(--sans);box-shadow:0 2px 10px rgba(0,0,0,.25);cursor:pointer}
+.erkunden:hover{background:var(--wiese-hell)}
+.leaflet-container{font-family:var(--sans)}
