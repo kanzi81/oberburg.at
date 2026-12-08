@@ -24,7 +24,7 @@ a:hover{text-decoration-thickness:2px}
 h1,h2,h3{font-family:var(--serif);font-weight:600;color:var(--wald);margin:0}
 
 /* Kopf */
-header{padding:26px 0;border-bottom:1px solid var(--linie)}
+header{padding:26px 0}
 header .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
 .marke{font-family:var(--serif);font-weight:600;font-size:24px;color:var(--wald);text-decoration:none;letter-spacing:.01em}
 .ort{font-size:14px;color:var(--gedaempft);letter-spacing:.04em}
@@ -37,8 +37,8 @@ header .wrap{display:flex;align-items:baseline;justify-content:space-between;gap
 .hero .luftbild{margin:48px 0 0}
 
 /* Abschnitte */
-section{padding:88px 0;border-top:1px solid var(--linie)}
-section.flaeche{background:var(--sandstein);border-top:0}
+section{padding:88px 0}
+section.flaeche{background:var(--sandstein)}
 h2{font-size:clamp(30px,3.8vw,44px);line-height:1.1;margin-bottom:24px}
 h2::after{content:"";display:block;width:48px;height:2px;background:var(--wiese);margin-top:18px}
 .zwei{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start}
@@ -90,7 +90,7 @@ h2::after{content:"";display:block;width:48px;height:2px;background:var(--wiese)
 .leaflet-container{font-family:var(--sans)}
 
 /* Fuß */
-footer{color:var(--gedaempft);font-size:14px;padding:28px 0 40px;border-top:1px solid var(--linie)}
+footer{color:var(--gedaempft);font-size:14px;padding:28px 0 40px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:var(--gedaempft)}
 
